@@ -31,20 +31,6 @@
   adjustOffsets();
   window.addEventListener('resize', adjustOffsets);
 
-  // ----- 写真枠：images/ に写真があれば差し込み、無ければイラストのまま -----
-  document.querySelectorAll('[data-photo]').forEach(function (slot) {
-    var img = new Image();
-    img.className = 'slot-photo';
-    img.alt = slot.getAttribute('data-alt') || '';
-    img.decoding = 'async';
-    img.addEventListener('load', function () {
-      slot.appendChild(img);
-      slot.classList.add('has-photo');
-      slot.removeAttribute('aria-hidden');
-    });
-    img.src = slot.getAttribute('data-photo');
-  });
-
   // ----- 電話ボタン：サンプルなので発信せず案内を表示 -----
   // 公開時はこの処理を削除し、href を実際の番号にすればそのまま発信できます。
   var modal = document.getElementById('tel-modal');

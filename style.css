@@ -153,10 +153,11 @@ p { margin: 0 0 .8em; }
 
 /* ---------- メインビジュアル ---------- */
 .hero {
+  /* 店内の雰囲気写真（イメージ）を背景に。文字が読めるよう暗めの膜をかける */
   background:
-    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, .35) 0 60px, transparent 61px),
-    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, .25) 0 90px, transparent 91px),
-    var(--yellow);
+    linear-gradient(rgba(40, 18, 6, .35), rgba(40, 18, 6, .55)),
+    url("images/hero.jpg") center / cover no-repeat,
+    #5a2e14;
   position: relative;
   overflow: hidden;
   border-bottom: 8px solid var(--red);
@@ -190,7 +191,22 @@ p { margin: 0 0 .8em; }
   position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%);
   width: 10px; height: 10px; border-radius: 50%; background: var(--yellow);
 }
-.hero-body { text-align: center; padding: 26px 18px 44px; max-width: 760px; margin: 0 auto; }
+.hero-body {
+  text-align: center;
+  max-width: 720px;
+  margin: 26px 14px 44px;
+  padding: 24px 18px 22px;
+  background: rgba(255, 207, 31, .95);
+  border: 4px solid #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, .25);
+}
+@media (min-width: 760px) { .hero-body { margin: 40px auto 60px; padding: 34px 30px 28px; } }
+.hero-photo-note {
+  margin: 4px 0 0;
+  font-size: .8rem;
+  color: #5b463a;
+}
 .hero-since {
   display: inline-block;
   background: var(--white);
@@ -201,57 +217,16 @@ p { margin: 0 0 .8em; }
   padding: 2px 18px;
   font-size: 1rem;
 }
-.hero-title { margin: 14px 0 10px; font-size: 2rem; line-height: 1.35; font-weight: 900; }
+.hero-title { margin: 14px 0 10px; font-size: 1.75rem; line-height: 1.4; font-weight: 900; }
+.hero-title em { white-space: nowrap; }
 .hero-catch { display: block; }
 .hero-title em { font-style: normal; color: var(--red); background: linear-gradient(transparent 62%, #fff 62%); }
-.hero-lead { font-size: 1.1rem; font-weight: 700; }
+.hero-lead { font-size: 1.1rem; font-weight: 700; margin-bottom: 18px; }
 @media (min-width: 768px) { .hero-title { font-size: 2.8rem; } }
-
-/* どんぶりのイラスト */
-.hero-illust { width: 240px; height: 200px; margin: 10px auto 20px; position: relative; }
-.steam { position: absolute; top: 0; left: 50%; transform: translateX(-50%); display: flex; gap: 22px; }
-.steam span {
-  width: 10px; height: 46px; border-radius: 10px;
-  border-left: 5px solid rgba(255, 255, 255, .9);
-  animation: steam 2.6s ease-in-out infinite;
-}
-.steam span:nth-child(2) { animation-delay: .5s; }
-.steam span:nth-child(3) { animation-delay: 1s; }
-@keyframes steam {
-  0% { opacity: 0; transform: translateY(10px) skewX(0); }
-  50% { opacity: 1; transform: translateY(-4px) skewX(-10deg); }
-  100% { opacity: 0; transform: translateY(-16px) skewX(8deg); }
-}
-.bowl { position: absolute; bottom: 0; left: 0; right: 0; height: 140px; }
-.bowl-soup {
-  position: absolute; top: 0; left: 0; right: 0; height: 56px;
-  background: radial-gradient(ellipse at center, #e9a948 0 55%, #c97f2a 100%);
-  border-radius: 50%;
-  border: 6px solid var(--red);
-  z-index: 2;
-  overflow: hidden;
-}
-.bowl-body {
-  position: absolute; top: 28px; left: 0; right: 0; bottom: 0;
-  background: var(--red);
-  border-radius: 0 0 120px 120px / 0 0 110px 110px;
-  overflow: hidden;
-}
-.bowl-body .raimon {
-  position: absolute; left: 0; right: 0; top: 38px; height: 16px;
-  background: repeating-linear-gradient(90deg, #fff 0 4px, transparent 4px 10px, #fff 10px 14px, transparent 14px 20px);
-  opacity: .9;
-}
-.topping { position: absolute; display: block; }
-.naruto { width: 30px; height: 30px; border-radius: 50%; background: #fff; border: 3px solid #f2a3b6; top: 8px; left: 46px; box-shadow: inset 0 0 0 5px #fff, inset 0 0 0 8px #f2a3b6; }
-.chashu-slice { width: 56px; height: 38px; border-radius: 50%; background: #b5643a; border: 4px solid #6e3415; top: 4px; left: 110px; }
-.negi { width: 12px; height: 8px; border-radius: 50%; background: var(--green); }
-.negi.n1 { top: 30px; left: 88px; } .negi.n2 { top: 12px; left: 92px; } .negi.n3 { top: 26px; left: 176px; }
-.egg { width: 34px; height: 26px; border-radius: 50%; background: #fff; top: 16px; left: 180px; box-shadow: inset 0 0 0 7px #fff; background-image: radial-gradient(circle, #f6a713 0 45%, #fff 46%); }
 
 .hero-buttons { display: flex; flex-direction: column; gap: 12px; align-items: center; }
 @media (min-width: 600px) { .hero-buttons { flex-direction: row; justify-content: center; } }
-.hero-tel-note { margin-top: 10px; font-weight: 700; font-size: 1.05rem; }
+.hero-tel-note { margin: 14px 0 0; font-weight: 700; font-size: 1.05rem; }
 
 /* ---------- ボタン ---------- */
 .btn {
@@ -458,8 +433,9 @@ p { margin: 0 0 .8em; }
 /* メニューカードの小イラスト */
 .menu-illust {
   position: relative;
-  flex: 0 0 120px;
-  height: 120px;
+  flex: 0 0 132px;
+  min-height: 132px;
+  align-self: stretch;
   background: #ffe680;
   overflow: hidden;
 }
@@ -629,35 +605,29 @@ p { margin: 0 0 .8em; }
 .modal-title { font-size: 1.3rem; font-weight: 900; color: var(--red); }
 
 /* ---------- 写真枠 ----------
-   images/ に決められた名前の写真を置くと、イラストの上に写真が表示されます。
-   写真が無い間はイラストのまま表示されます。 */
+   写真（images/）を表示し、読み込めなかったときだけ下のイラストを表示します。 */
 .photo-slot { position: relative; }
 .slot-photo {
   position: absolute; inset: 0; z-index: 5;
   width: 100%; height: 100%;
   object-fit: cover;
   display: block;
-  animation: photo-in .4s ease-out;
 }
-@keyframes photo-in { from { opacity: 0; } to { opacity: 1; } }
 .photo-slot.has-photo > :not(.slot-photo) { visibility: hidden; }
-
-/* 写真が入ったときの枠の大きさ・形 */
-.hero-illust.has-photo {
-  width: 100%; max-width: 560px; height: auto; aspect-ratio: 4 / 3;
-  border-radius: 18px; overflow: hidden;
-  border: 6px solid #fff; box-shadow: 0 6px 0 var(--red);
+.photo-slot.has-photo::after { /* 各写真に「イメージ」と表示 */
+  content: "※写真はイメージです";
+  position: absolute; right: 6px; bottom: 6px; z-index: 6;
+  background: rgba(0, 0, 0, .6);
+  color: #fff;
+  font-size: .68rem;
+  line-height: 1.4;
+  padding: 2px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
 }
-.feature-illust.has-photo {
-  width: 100%; height: auto; aspect-ratio: 4 / 3;
-  border-radius: 10px; overflow: hidden;
-}
+.menu-illust.has-photo::after { font-size: .58rem; right: 4px; bottom: 4px; padding: 1px 5px; }
 .menu-feature-illust.has-photo { padding: 0; min-height: 300px; }
-.takeout-illust.has-photo { height: auto; aspect-ratio: 16 / 9; overflow: hidden; }
-.chashu-illust.has-photo {
-  width: 100%; max-width: 480px; height: auto; aspect-ratio: 4 / 3;
-  border-radius: 14px; overflow: hidden; border: 4px solid var(--yellow);
-}
+.menu-feature-illust.has-photo::after { font-size: .78rem; right: 10px; bottom: 10px; }
 
 /* ---------- 動きを減らす設定 ---------- */
 @media (prefers-reduced-motion: reduce) {

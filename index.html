@@ -59,22 +59,6 @@
         </h1>
         <p class="hero-lead">ひとりでも、家族でも。<br>早い・うまい・あったかい、地元の町中華です。</p>
 
-        <!-- 写真の代わりのイラスト（ラーメンどんぶり） -->
-        <div class="photo-slot hero-illust" aria-hidden="true" data-photo="images/hero.jpg" data-alt="秀来軒の料理">
-          <div class="steam"><span></span><span></span><span></span></div>
-          <div class="bowl">
-            <div class="bowl-soup">
-              <span class="topping naruto"></span>
-              <span class="topping chashu-slice"></span>
-              <span class="topping negi n1"></span>
-              <span class="topping negi n2"></span>
-              <span class="topping negi n3"></span>
-              <span class="topping egg"></span>
-            </div>
-            <div class="bowl-body"><span class="raimon"></span></div>
-          </div>
-        </div>
-
         <div class="hero-buttons">
           <a href="tel:000-0000-0000" class="btn btn-call js-tel">
             <span class="btn-icon" aria-hidden="true">&#9742;</span>電話をかける
@@ -82,6 +66,7 @@
           <a href="#menu" class="btn btn-sub">メニューを見る</a>
         </div>
         <p class="hero-tel-note">TEL 000-0000-0000（仮）</p>
+        <p class="hero-photo-note">※背景の写真はイメージです</p>
       </div>
     </section>
 
@@ -115,7 +100,7 @@
         <h3 class="sub-title center">気軽に入れる、3つの理由</h3>
         <ul class="feature-list">
           <li class="feature">
-            <div class="photo-slot feature-illust illust-seat" aria-hidden="true" data-photo="images/seats.jpg" data-alt="カウンター・テーブル・小上がりの店内">
+            <div class="feature-illust illust-seat" aria-hidden="true">
               <span class="ill-counter"></span>
               <span class="ill-stool s1"></span><span class="ill-stool s2"></span><span class="ill-stool s3"></span>
             </div>
@@ -123,14 +108,14 @@
             <p>カウンター・テーブル・小上がりをご用意。おひとり様も、小さなお子さま連れのご家族も、ゆっくりどうぞ。</p>
           </li>
           <li class="feature">
-            <div class="photo-slot feature-illust illust-fast" aria-hidden="true" data-photo="images/kitchen.jpg" data-alt="厨房で調理する様子">
+            <div class="feature-illust illust-fast" aria-hidden="true">
               <span class="ill-clock"><span class="hand h1"></span><span class="hand h2"></span></span>
             </div>
             <h4>とにかく早い</h4>
             <p>注文を受けてから手際よく仕上げるので、料理がすぐ出てきます。忙しいお昼休みにも。</p>
           </li>
           <li class="feature">
-            <div class="photo-slot feature-illust illust-bag" aria-hidden="true" data-photo="images/takeout-bag.jpg" data-alt="持ち帰り用の袋">
+            <div class="feature-illust illust-bag" aria-hidden="true">
               <span class="ill-bag"><span class="bag-handle"></span></span>
             </div>
             <h4>持ち帰り・出前OK</h4>
@@ -149,7 +134,7 @@
         <!-- 看板メニュー：肉うま煮定食 -->
         <article class="menu-feature">
           <div class="menu-feature-badge">当店<br>いちばん人気</div>
-          <div class="photo-slot menu-feature-illust" aria-hidden="true" data-photo="images/menu-nikuumani.jpg" data-alt="肉うま煮定食">
+          <div class="photo-slot menu-feature-illust has-photo"><img class="slot-photo" src="images/menu-nikuumani.jpg" alt="肉うま煮定食（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()">
             <!-- 写真の代わりのイラスト：うま煮の皿・ごはん・スープ -->
             <div class="tray">
               <div class="plate-big">
@@ -175,7 +160,7 @@
         <!-- その他の人気メニュー -->
         <ul class="menu-grid">
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-fried-rice" aria-hidden="true" data-photo="images/menu-chahan.jpg" data-alt="チャーハン"><span class="dome"></span><span class="plate"></span></div>
+            <div class="photo-slot menu-illust ill-fried-rice has-photo"><img class="slot-photo" src="images/menu-chahan.jpg" alt="チャーハン（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="dome"></span><span class="plate"></span></div>
             <div class="menu-card-body">
               <h3>チャーハン</h3>
               <p>パラッと香ばしい、昔ながらの味。</p>
@@ -183,7 +168,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-noodle ill-tanmen" aria-hidden="true" data-photo="images/menu-tanmen.jpg" data-alt="タンメン"><span class="soup"></span><span class="veg v1"></span><span class="veg v2"></span><span class="veg v3"></span><span class="bowl-rim"></span></div>
+            <div class="photo-slot menu-illust ill-noodle ill-tanmen has-photo"><img class="slot-photo" src="images/menu-tanmen.jpg" alt="タンメン（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="soup"></span><span class="veg v1"></span><span class="veg v2"></span><span class="veg v3"></span><span class="bowl-rim"></span></div>
             <div class="menu-card-body">
               <h3>タンメン</h3>
               <p>野菜のうまみが溶けたやさしい塩スープ。</p>
@@ -191,7 +176,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-noodle ill-wonton" aria-hidden="true" data-photo="images/menu-wantanmen.jpg" data-alt="ワンタン麺"><span class="soup"></span><span class="wonton w1"></span><span class="wonton w2"></span><span class="wonton w3"></span><span class="bowl-rim"></span></div>
+            <div class="photo-slot menu-illust ill-noodle ill-wonton has-photo"><img class="slot-photo" src="images/menu-wantanmen.jpg" alt="ワンタン麺（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="soup"></span><span class="wonton w1"></span><span class="wonton w2"></span><span class="wonton w3"></span><span class="bowl-rim"></span></div>
             <div class="menu-card-body">
               <h3>ワンタン麺</h3>
               <p>つるんとしたワンタンと醤油スープ。</p>
@@ -199,7 +184,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-gyoza" aria-hidden="true" data-photo="images/menu-gyoza.jpg" data-alt="餃子"><span class="gz g1"></span><span class="gz g2"></span><span class="gz g3"></span><span class="gz g4"></span><span class="gz g5"></span><span class="plate"></span></div>
+            <div class="photo-slot menu-illust ill-gyoza has-photo"><img class="slot-photo" src="images/menu-gyoza.jpg" alt="餃子（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="gz g1"></span><span class="gz g2"></span><span class="gz g3"></span><span class="gz g4"></span><span class="gz g5"></span><span class="plate"></span></div>
             <div class="menu-card-body">
               <h3>餃子</h3>
               <p>皮はパリッ、中はジューシー。</p>
@@ -207,7 +192,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-karaage" aria-hidden="true" data-photo="images/menu-karaage.jpg" data-alt="唐揚げ定食"><span class="kr k1"></span><span class="kr k2"></span><span class="kr k3"></span><span class="kr k4"></span><span class="lettuce"></span><span class="plate"></span></div>
+            <div class="photo-slot menu-illust ill-karaage has-photo"><img class="slot-photo" src="images/menu-karaage.jpg" alt="唐揚げ定食（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="kr k1"></span><span class="kr k2"></span><span class="kr k3"></span><span class="kr k4"></span><span class="lettuce"></span><span class="plate"></span></div>
             <div class="menu-card-body">
               <h3>唐揚げ定食</h3>
               <p>大きめの唐揚げでボリューム満点。</p>
@@ -215,7 +200,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-yasai" aria-hidden="true" data-photo="images/menu-nikuyasai.jpg" data-alt="肉野菜定食"><span class="ys y1"></span><span class="ys y2"></span><span class="ys y3"></span><span class="ys y4"></span><span class="ys y5"></span><span class="plate"></span></div>
+            <div class="photo-slot menu-illust ill-yasai has-photo"><img class="slot-photo" src="images/menu-nikuyasai.jpg" alt="肉野菜定食（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="ys y1"></span><span class="ys y2"></span><span class="ys y3"></span><span class="ys y4"></span><span class="ys y5"></span><span class="plate"></span></div>
             <div class="menu-card-body">
               <h3>肉野菜定食</h3>
               <p>シャキシャキ野菜と豚肉の炒め。</p>
@@ -223,7 +208,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-motsu" aria-hidden="true" data-photo="images/menu-motsuni.jpg" data-alt="もつ煮込み"><span class="soup"></span><span class="ms m1"></span><span class="ms m2"></span><span class="ms m3"></span><span class="negi-top"></span><span class="bowl-rim"></span></div>
+            <div class="photo-slot menu-illust ill-motsu has-photo"><img class="slot-photo" src="images/menu-motsuni.jpg" alt="もつ煮込み（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="soup"></span><span class="ms m1"></span><span class="ms m2"></span><span class="ms m3"></span><span class="negi-top"></span><span class="bowl-rim"></span></div>
             <div class="menu-card-body">
               <h3>もつ煮込み</h3>
               <p>じっくり煮込んだ、味しみの一品。</p>
@@ -231,7 +216,7 @@
             </div>
           </li>
           <li class="menu-card">
-            <div class="photo-slot menu-illust ill-curry" aria-hidden="true" data-photo="images/menu-kakunicurry.jpg" data-alt="角煮カレー"><span class="rice-side"></span><span class="roux"></span><span class="kakuni c1"></span><span class="kakuni c2"></span><span class="plate"></span></div>
+            <div class="photo-slot menu-illust ill-curry has-photo"><img class="slot-photo" src="images/menu-kakunicurry.jpg" alt="角煮カレー（イメージ）" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove('has-photo');this.remove()"><span class="rice-side"></span><span class="roux"></span><span class="kakuni c1"></span><span class="kakuni c2"></span><span class="plate"></span></div>
             <div class="menu-card-body">
               <h3>角煮カレー</h3>
               <p>とろける角煮がごろっと乗ったカレー。</p>
@@ -239,7 +224,7 @@
             </div>
           </li>
         </ul>
-        <p class="menu-note">※価格はすべて仮の表示です。このほかにも麺類・ご飯もの・一品料理を多数ご用意しています。</p>
+        <p class="menu-note">※写真はすべてイメージです（実際の料理とは異なります）。<br>※価格はすべて仮の表示です。このほかにも麺類・ご飯もの・一品料理を多数ご用意しています。</p>
       </div>
     </section>
 
@@ -251,7 +236,7 @@
 
         <div class="takeout-grid">
           <div class="takeout-box">
-            <div class="photo-slot takeout-illust" aria-hidden="true" data-photo="images/takeout.jpg" data-alt="テイクアウトの料理">
+            <div class="takeout-illust" aria-hidden="true">
               <span class="box-food"><span class="box-lid"></span></span>
             </div>
             <h3>テイクアウト</h3>
@@ -264,7 +249,7 @@
           </div>
 
           <div class="takeout-box">
-            <div class="photo-slot takeout-illust" aria-hidden="true" data-photo="images/delivery.jpg" data-alt="出前の様子">
+            <div class="takeout-illust" aria-hidden="true">
               <span class="okamochi"><span class="oka-handle"></span><span class="oka-line"></span></span>
             </div>
             <h3>出前</h3>
@@ -294,7 +279,7 @@
           <div class="chashu-ribbon">年末限定</div>
           <h2 class="chashu-title">自家製チャーシュー<br><span>ご予約受付中</span></h2>
 
-          <div class="photo-slot chashu-illust" aria-hidden="true" data-photo="images/chashu.jpg" data-alt="年末の自家製チャーシュー">
+          <div class="chashu-illust" aria-hidden="true">
             <span class="chashu-roll"><span class="string st1"></span><span class="string st2"></span><span class="string st3"></span></span>
             <span class="chashu-cut c1"></span>
             <span class="chashu-cut c2"></span>
@@ -357,7 +342,7 @@
   <footer class="site-footer">
     <p class="footer-name">町中華 秀来軒</p>
     <p>千葉市中央区・蘇我 ／ 創業1976年</p>
-    <p class="footer-sample">このページは提案用サンプル（非公式）です。<br>実在の店舗情報とは異なる仮の内容を含みます。</p>
+    <p class="footer-sample">このページは提案用サンプル（非公式）です。<br>実在の店舗情報とは異なる仮の内容を含みます。<br>※掲載の写真はすべてイメージです（Pexels の無料写真素材を使用）。</p>
     <p class="copyright">&copy; 秀来軒（サンプル）</p>
   </footer>
 
