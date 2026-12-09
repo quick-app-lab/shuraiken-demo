@@ -628,6 +628,37 @@ p { margin: 0 0 .8em; }
 .modal-box { background: #fff; border-radius: 18px; border: 5px solid var(--red); max-width: 420px; padding: 24px 22px; text-align: center; }
 .modal-title { font-size: 1.3rem; font-weight: 900; color: var(--red); }
 
+/* ---------- 写真枠 ----------
+   images/ に決められた名前の写真を置くと、イラストの上に写真が表示されます。
+   写真が無い間はイラストのまま表示されます。 */
+.photo-slot { position: relative; }
+.slot-photo {
+  position: absolute; inset: 0; z-index: 5;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  animation: photo-in .4s ease-out;
+}
+@keyframes photo-in { from { opacity: 0; } to { opacity: 1; } }
+.photo-slot.has-photo > :not(.slot-photo) { visibility: hidden; }
+
+/* 写真が入ったときの枠の大きさ・形 */
+.hero-illust.has-photo {
+  width: 100%; max-width: 560px; height: auto; aspect-ratio: 4 / 3;
+  border-radius: 18px; overflow: hidden;
+  border: 6px solid #fff; box-shadow: 0 6px 0 var(--red);
+}
+.feature-illust.has-photo {
+  width: 100%; height: auto; aspect-ratio: 4 / 3;
+  border-radius: 10px; overflow: hidden;
+}
+.menu-feature-illust.has-photo { padding: 0; min-height: 300px; }
+.takeout-illust.has-photo { height: auto; aspect-ratio: 16 / 9; overflow: hidden; }
+.chashu-illust.has-photo {
+  width: 100%; max-width: 480px; height: auto; aspect-ratio: 4 / 3;
+  border-radius: 14px; overflow: hidden; border: 4px solid var(--yellow);
+}
+
 /* ---------- 動きを減らす設定 ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
